@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name="ft_package"
+version="0.0.1"
+description="my own package"
+authors=[{name = "thashimo"}]
+readme="README.md"
+license="MIT"
+requires-python=">=3.10"
+dependencies=[]
+
+[tool.setuptools.packages.find]
+where = ["."]

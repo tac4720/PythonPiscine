@@ -1,7 +1,9 @@
 import sys
 
+
 def main():
-    """displays the sums of its upper-case characters, lower-case characters, punctuation characters, digits, and spaces.""" 
+    """displays the sums of its upper-case characters, lower-case characters,
+    punctuation characters, digits, and spaces."""
     args = sys.argv
     try:
         assert len(args) <= 2, "more than one argument is provided"
@@ -14,7 +16,7 @@ def main():
         text = sys.stdin.readline()
     else:
         text = args[1]
-    
+
     upper = sum(c.isupper() for c in text)
     lower = sum(c.islower() for c in text)
     punctuation = sum("!" <= c <= "~" and not c.isalnum() for c in text)
@@ -27,6 +29,7 @@ def main():
     print(f"{punctuation} punctuation marks")
     print(f"{space} spaces")
     print(f"{digit} digits")
+
 
 if __name__ == "__main__":
     main()

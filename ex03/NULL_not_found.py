@@ -2,16 +2,16 @@ from typing import Any
 
 def NULL_not_found(object: Any) -> int:
     if object is None:
-        print(f"None : {type(object)}")
+        print(f"Nothing: {object} {type(object)}")
     elif type(object) is float and object != object:
-        print(f"Nah : {type(object)}")
+        print(f"Cheese: {object} {type(object)}")
     elif type(object) is int and object == 0:
-        print(f"Zero : {type(object)}")
+        print(f"Zero: {object} {type(object)}")
     elif type(object) is str and object == "":
-        print(f"Empty : {type(object)}")
+        print(f"Empty: {type(object)}")
     elif type(object) is bool and object == False:
-        print(f"Fake : {type(object)}")
+        print(f"Fake: {object} {type(object)}")
     else:
-        print("Type not found")
+        print("Type not Found")
         return 1
     return 0

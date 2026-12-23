@@ -1,8 +1,9 @@
 import sys
 
+
 def main():
     """takes a string as an argument and encodes it into Morse Code"""
-    NESTED_MORSE = { " ": "/ ",
+    NESTED_MORSE = {" ": "/ ",
                     "A": ".- ",
                     "B": "-... ",
                     "C": "-.-. ",
@@ -51,7 +52,8 @@ def main():
         return
 
     result = "".join(NESTED_MORSE[c] for c in args[1].upper())
-    print(result)
+    print(result.rstrip())
 
-if __name__ =="__main__":
+
+if __name__ == "__main__":
     main()
