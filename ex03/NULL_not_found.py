@@ -1,5 +1,6 @@
 from typing import Any
 
+
 def NULL_not_found(object: Any) -> int:
     if object is None:
         print(f"Nothing: {object} {type(object)}")
@@ -9,7 +10,7 @@ def NULL_not_found(object: Any) -> int:
         print(f"Zero: {object} {type(object)}")
     elif type(object) is str and object == "":
         print(f"Empty: {type(object)}")
-    elif type(object) is bool and object == False:
+    elif type(object) is bool and object is False:
         print(f"Fake: {object} {type(object)}")
     else:
         print("Type not Found")

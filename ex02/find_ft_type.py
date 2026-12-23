@@ -1,5 +1,6 @@
 from typing import Any
 
+
 def all_thing_is_obj(object: Any) -> int:
     if (type(object) in (list, tuple, set, dict)):
         print(f"{type(object).__name__.capitalize()} : {type(object)}")
@@ -8,4 +9,3 @@ def all_thing_is_obj(object: Any) -> int:
     else:
         print("Type not found")
     return 42
-
